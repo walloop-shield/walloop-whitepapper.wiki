@@ -1,4 +1,4 @@
-**Version:** 0.2 (Feb 13, 2026)  
+**Version:** 1.0 (Feb 13, 2026)  
 **Author:** Walloop Core Team  
 
 ---
